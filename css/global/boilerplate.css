@@ -1,0 +1,70 @@
+:root{
+    --color-main-primary: hsl(126, 60%, 53%);
+    --color-main-secondary: hsl(40, 100%, 62%);
+    --color-main-tertiary: hsl(11, 92%, 55%);
+    --color-text-dark-primary: hsl(220, 4%, 14%);
+    --color-text-dark-secondary: hsl(0, 0%, 45%);
+    --color-text-dark-disabled: hsl(264, 4%, 71%);
+    --color-text-light-primary: hsl(0, 0%, 100%);
+    --color-text-light-secondary: hsl(220, 2%, 76%);
+    --color-text-light-disabled: hsl(225, 2%, 62%);
+    --color-warning-default: hsl(55, 97%, 55%);
+    --primary-font: "Lato", sans-serif;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+        margin: 0;
+        padding: 0;
+}
+
+body{
+    font-family: 'Lato', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-weight: normal;
+    margin: 0;
+    font-weight: 900;
+}
+
+h1{
+    font-size: calc(48/16*1rem);
+}
+
+h2{
+    font-size: calc(40/16*1rem);
+}
+
+h3{
+    font-size: calc(32/16*1rem);
+}
+
+h4{
+    font-size: calc(24/16*1rem);
+}
+
+h5{
+    font-size: calc(20/16*1rem);
+}
+
+h6{
+    font-size: calc(18/16*1rem);
+}
+
+img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a{
+    text-decoration: none;
+}
+
+li{
+    list-style: none;
+}
