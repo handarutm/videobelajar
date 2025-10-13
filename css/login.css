@@ -1,0 +1,126 @@
+main {
+    font-family: "Inter", sans-serif;
+    background-color: #fffdf6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 590px;
+}
+
+label span{
+    color: red
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--color-text-dark-secondary);
+    font-size: 14px;
+}
+
+.input-group {
+     position: relative;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 40px 12px 12px; /* biar ada ruang untuk ikon */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+label{
+    display: block;
+    margin: 16px 0;
+    color: var(--color-text-dark-secondary);
+}
+
+.toggle-eye {
+    position: absolute;
+    right: 12px;
+    top: 70%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    fill: var(--color-text-dark-secondary);
+    width: 22px;
+    height: 22px;
+}
+
+.forgot-password {
+    display: block;
+    text-align: right;
+    margin-top: 10px;
+    color: var(--color-text-dark-secondary);;
+    text-decoration: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #00d26a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #00b85d;
+}
+
+.register-button{
+    background-color: var(--color-main-primary-100);
+    color: var(--color-main-primary);
+}
+
+
+.separator {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 14px;
+    color: var(--color-text-dark-secondary);
+    position: relative;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+    display: inline-block;
+    width: 40%;
+    height: 1px;
+    background-color: #ccc;
+    vertical-align: middle;
+    position: relative;
+    top: -0.1em;
+}
+
+.separator::before {
+    margin-right: 10px;
+}
+
+.separator::after {
+    margin-left: 10px;
+}
+
+.google-button {
+    display: block;
+    margin: 16px auto;
+}

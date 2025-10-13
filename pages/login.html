@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - VideoBelajar</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body class="container">
+    <header>
+        <nav>
+            <div class="navbar">
+                <div class="nav-logo"><a href=""><img src="../assets/images/logo-videobelajar.svg" alt="logo-videobelajar"></a></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="login-card">
+            <h2>Masuk ke Akun</h2>
+            <p>Yuk, lanjutin belajarmu di videobelajar.</p>
+
+            <div class="input-group">
+                <label for="email">Email <span>*</span></label>
+                <input type="email" placeholder="" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Kata Sandi <span>*</span></label>
+                <input type="password" id="password" placeholder="" required>
+                <!-- <svg id="eyeIcon" class="toggle-eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> -->
+                <img src="../assets/images/eye-password-show.svg" alt="" srcset="" id="eyeIcon" class="toggle-eye">
+                <path d="M12 4.5C7.305 4.5 3.275 7.364 1.5 12c1.775 4.636 5.805 7.5 10.5 7.5s8.725-2.864 10.5-7.5C20.725 7.364 16.695 4.5 12 4.5zm0 12a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/>
+                <circle cx="12" cy="12" r="2.5"/>
+                </svg>
+            </div>
+
+            <a href="" class="forgot-password">Lupa Password?</a>
+
+            <button>Masuk</button>
+            <button class="register-button">Daftar</button>
+
+            <div class="separator">atau</div>
+
+            <a href=""><img class="google-button" src="../assets/images/GoogleButton.svg" alt="Google SSO">
+            </a>
+
+        </div>
+    </main>
+    <script src="../js/login.js"></script>
+</body>

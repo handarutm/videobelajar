@@ -1,5 +1,6 @@
 :root{
     --color-main-primary: hsl(126, 60%, 53%);
+    --color-main-primary-100: hsl(105, 87%, 94%);
     --color-main-secondary: hsl(40, 100%, 62%);
     --color-main-tertiary: hsl(11, 92%, 55%);
     --color-text-dark-primary: hsl(220, 4%, 14%);
@@ -23,6 +24,10 @@ html, body {
 
 body{
     font-family: 'Lato', sans-serif;
+}
+
+a{
+    text-decoration: none;
 }
 
 h1, h2, h3, h4, h5, h6{
