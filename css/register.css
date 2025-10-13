@@ -1,7 +1,4 @@
 header {
-    position: fixed;
-    top: 0;
-    left: 0;
     width: 100vw;
     z-index: 1000;
     background: #fff;
@@ -23,6 +20,7 @@ main {
 .register-card {
     background: white;
     padding: 30px;
+    align-self: flex-start;
     border-radius: 12px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     width: 590px;
